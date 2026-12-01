@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-</resources>
+
+        <color name="navy">#0B2B6B</color>
+        <color name="navy_dark">#071D4A</color>
+        <color name="gold">#F4B41A</color>
+        <color name="white">#FFFFFF</color>
+        <color name="text_primary">#111827</color>
+        <color name="text_secondary">#4B5563</color>
+        <color name="bg_light">#FFFFFF</color>
+        <color name="card_selected">#EEF3FC</color>
+    </resources>

@@ -1,6 +1,9 @@
 package com.example.nuorderingsystem;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button;
+import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -15,10 +18,24 @@ public class DashboardActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_dashboard);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
+
+
+
+
+
+
+
+        TextView txtWelcome =
+                findViewById(R.id.tvWelcome);
+        String username = getIntent()
+                .getStringExtra("username");
+        if (username == null || username.isEmpty()) {
+            username = "Guest";
+        }
+        txtWelcome.setText("Welcome, " + username + "!");
+
+
+
+
     }
 }
