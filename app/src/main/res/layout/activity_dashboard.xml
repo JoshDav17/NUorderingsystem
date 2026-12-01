@@ -10,7 +10,7 @@
 
 
 
-   //HEADING
+
 
     <TextView
         android:id="@+id/tvHeaderTitle"
@@ -30,7 +30,7 @@
 
 
 
-    //WELCOME GREET
+
     <TextView
         android:id="@+id/tvWelcome"
         android:layout_width="0dp"
@@ -47,7 +47,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    //PROMPT
+
     <TextView
         android:id="@+id/tvChooseGadget"
         android:layout_width="0dp"
@@ -63,7 +63,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    //MENU LISTS
+
     <LinearLayout
         android:id="@+id/menuContainer"
         android:layout_width="0dp"
@@ -76,7 +76,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
-        //IPHONE 17 PRO MAX
+
         <CheckBox
             android:id="@+id/cbIphone17ProMax"
             android:layout_width="match_parent"
@@ -87,7 +87,7 @@
             android:textSize="16sp"
             app:buttonTint="@color/navy" />
 
-        //Ipad
+
         <CheckBox
             android:id="@+id/cbIpad"
             android:layout_width="match_parent"
@@ -98,7 +98,7 @@
             android:textSize="16sp"
             app:buttonTint="@color/navy" />
 
-        //MACBOOK
+
         <CheckBox
             android:id="@+id/cbMacbook"
             android:layout_width="match_parent"
@@ -109,7 +109,7 @@
             android:textSize="16sp"
             app:buttonTint="@color/navy" />
 
-        //Airpods
+
         <CheckBox
             android:id="@+id/cbAirpods"
             android:layout_width="match_parent"
@@ -120,7 +120,7 @@
             android:textSize="16sp"
             app:buttonTint="@color/navy" />
 
-        //IMAC
+
         <CheckBox
             android:id="@+id/cbImac"
             android:layout_width="match_parent"
@@ -143,7 +143,7 @@
 
     </LinearLayout>
 
-    //VIEW ORDER BUTTON
+
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnViewOrder"
         android:layout_width="0dp"
